@@ -75,7 +75,8 @@ a {
 
 .primary-nav a,
 .utility-link,
-.account-menu summary {
+.account-menu summary,
+.staff-menu summary {
     display: inline-flex;
     align-items: center;
     gap: 0.45rem;
@@ -91,7 +92,8 @@ a {
 
 .primary-nav a:hover,
 .utility-link:hover,
-.account-menu summary:hover {
+.account-menu summary:hover,
+.staff-menu summary:hover {
     color: var(--accent);
     background: var(--accent-soft);
 }
@@ -266,7 +268,31 @@ a {
     }
 
     .site-actions {
-        margin-left: auto;
+        order: 2;
+        flex: 1 1 100%;
+        justify-content: flex-end;
+        align-items: flex-start;
+        min-width: 0;
+        margin-left: 0;
+    }
+
+    .account-menu {
+        min-width: 0;
+    }
+
+    .account-menu summary span {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .account-menu__panel {
+        position: static;
+        min-width: 0;
+    }
+
+    .staff-menu[open] {
+        flex-basis: 100%;
     }
 }
 
@@ -282,7 +308,8 @@ a {
 
     .primary-nav a,
     .utility-link,
-    .account-menu summary {
+    .account-menu summary,
+    .staff-menu summary {
         padding: 0.35rem 0.5rem;
         font-size: 0.86rem;
     }
