@@ -276,7 +276,9 @@ a {
         margin-left: 0;
     }
 
-    .account-menu {
+    .account-menu,
+    .staff-menu {
+        position: static;
         min-width: 0;
     }
 
@@ -287,12 +289,13 @@ a {
     }
 
     .account-menu__panel {
-        position: static;
-        min-width: 0;
-    }
-
-    .staff-menu[open] {
-        flex-basis: 100%;
+        top: calc(100% + 0.25rem);
+        right: 0.75rem;
+        width: max-content;
+        max-width: calc(100% - 1.5rem);
+        max-height: 60vh;
+        box-sizing: border-box;
+        overflow-y: auto;
     }
 }
 
