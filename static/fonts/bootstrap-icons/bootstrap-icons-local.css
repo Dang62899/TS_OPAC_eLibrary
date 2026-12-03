@@ -1,0 +1,120 @@
+/* Bootstrap Icons Local Fallback CSS */
+/* This file provides local icon support in case CDN fails */
+
+@font-face {
+  font-family: 'bootstrap-icons';
+  font-display: swap;
+  src: url('bootstrap-icons.woff2?v=1.10.0') format('woff2');
+}
+
+.bi::before,
+[class^="bi-"]::before,
+[class*=" bi-"]::before {
+  display: inline-block;
+  font-family: bootstrap-icons !important;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  vertical-align: -0.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.bi-library::before { content: "\f30e"; }
+.bi-moon-fill::before { content: "\f746"; }
+.bi-sun-fill::before { content: "\f763"; }
+.bi-search::before { content: "\f74a"; }
+.bi-cart::before { content: "\f64a"; }
+.bi-person::before { content: "\f546"; }
+.bi-gear::before { content: "\f6d8"; }
+.bi-house::before { content: "\f30c"; }
+.bi-book::before { content: "\f304"; }
+.bi-plus::before { content: "\f55f"; }
+.bi-check::before { content: "\f26b"; }
+.bi-x::before { content: "\f78a"; }
+.bi-arrow-left::before { content: "\f245"; }
+.bi-arrow-right::before { content: "\f255"; }
+.bi-download::before { content: "\f347"; }
+.bi-upload::before { content: "\f77a"; }
+.bi-trash::before { content: "\f769"; }
+.bi-pencil::before { content: "\f537"; }
+.bi-exclamation-triangle::before { content: "\f33f"; }
+.bi-info-circle::before { content: "\f439"; }
+.bi-check-circle::before { content: "\f2ab"; }
+.bi-x-circle::before { content: "\f79a"; }
+.bi-star::before { content: "\f75f"; }
+.bi-star-fill::before { content: "\f760"; }
+.bi-heart::before { content: "\f587"; }
+.bi-heart-fill::before { content: "\f588"; }
+.bi-bookmark::before { content: "\f2b9"; }
+.bi-bookmark-fill::before { content: "\f2ba"; }
+.bi-clock::before { content: "\f2d8"; }
+.bi-calendar::before { content: "\f62f"; }
+.bi-filter::before { content: "\f3f5"; }
+.bi-menu-button::before { content: "\f476"; }
+.bi-list::before { content: "\f480"; }
+.bi-grid::before { content: "\f3e4"; }
+.bi-eye::before { content: "\f364"; }
+.bi-eye-slash::before { content: "\f366"; }
+.bi-lock::before { content: "\f4a3"; }
+.bi-unlock::before { content: "\f776"; }
+.bi-share::before { content: "\f54b"; }
+.bi-envelope::before { content: "\f34e"; }
+.bi-telephone::before { content: "\f763"; }
+.bi-globe::before { content: "\f413"; }
+.bi-arrow-up::before { content: "\f24b"; }
+.bi-arrow-down::before { content: "\f24d"; }
+.bi-chevron-left::before { content: "\f282"; }
+.bi-chevron-right::before { content: "\f284"; }
+.bi-chevron-up::before { content: "\f286"; }
+.bi-chevron-down::before { content: "\f288"; }
+.bi-dash::before { content: "\f335"; }
+.bi-three-dots::before { content: "\f79a"; }
+.bi-file::before { content: "\f389"; }
+.bi-files::before { content: "\f38d"; }
+.bi-folder::before { content: "\f3a9"; }
+.bi-image::before { content: "\f43d"; }
+.bi-music::before { content: "\f4d1"; }
+.bi-play::before { content: "\f54d"; }
+.bi-pause::before { content: "\f535"; }
+.bi-stop::before { content: "\f761"; }
+.bi-volume-mute::before { content: "\f787"; }
+.bi-volume-up::before { content: "\f78d"; }
+.bi-brightness-high::before { content: "\f28e"; }
+.bi-brightness-low::before { content: "\f290"; }
+.bi-emoji-smile::before { content: "\f354"; }
+.bi-hand-thumbs-up::before { content: "\f41e"; }
+.bi-hand-thumbs-down::before { content: "\f41c"; }
+.bi-rss::before { content: "\f549"; }
+.bi-github::before { content: "\f410"; }
+.bi-twitter::before { content: "\f76c"; }
+.bi-facebook::before { content: "\f37c"; }
+.bi-linkedin::before { content: "\f48f"; }
+.bi-instagram::before { content: "\f437"; }
+.bi-youtube::before { content: "\f79e"; }
+.bi-whatsapp::before { content: "\f793"; }
+.bi-telegram::before { content: "\f765"; }
+.bi-slack::before { content: "\f754"; }
+.bi-discord::before { content: "\f34a"; }
+
+/* Icon sizing utilities */
+.bi {
+  display: inline-block;
+  vertical-align: -0.125em;
+}
+
+.icon-xs { font-size: 0.875rem; width: 0.875rem; height: 0.875rem; }
+.icon-sm { font-size: 1rem; width: 1rem; height: 1rem; }
+.icon-md { font-size: 1.5rem; width: 1.5rem; height: 1.5rem; }
+.icon-lg { font-size: 2rem; width: 2rem; height: 2rem; }
+.icon-xl { font-size: 3rem; width: 3rem; height: 3rem; }
+
+/* Icon colors */
+.icon-primary { color: #6366f1; }
+.icon-success { color: #10b981; }
+.icon-danger { color: #ef4444; }
+.icon-warning { color: #f59e0b; }
+.icon-info { color: #3b82f6; }
+.icon-secondary { color: #ec4899; }

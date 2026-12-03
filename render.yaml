@@ -3,7 +3,7 @@ services:
     name: ts-elibrary
     runtime: python
     plan: free
-    buildCommand: "./build.sh"
+    buildCommand: "bash build.sh"
     startCommand: "gunicorn elibrary.wsgi:application --bind 0.0.0.0:$PORT"
     healthCheckPath: /accounts/login/
     envVars:

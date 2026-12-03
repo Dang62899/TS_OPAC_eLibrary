@@ -1,0 +1,17 @@
+{
+  "name": "9532nd Training Squadron eLibrary",
+  "short_name": "eLibrary",
+  "description": "Professional Library Management System",
+  "icons": [
+    {
+      "src": "/static/images/9532_training_squadron_seal.png",
+      "sizes": "768x768",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#6366f1",
+  "background_color": "#f8fafc",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/accounts/login/"
+}
